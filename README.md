@@ -178,38 +178,38 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   9 hrs 4 mins        ███████████░░░░░░░░░░░░░░   43.46 % 
-Other                    5 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.60 % 
-Bash                     1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-Markdown                 1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
-JSON                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Python                   6 hrs 15 mins       █████████░░░░░░░░░░░░░░░░   37.48 % 
+Other                    4 hrs 56 mins       ███████░░░░░░░░░░░░░░░░░░   29.54 % 
+Markdown                 1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+Bash                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+JSON                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
 
 💻 Operating System: 
-Linux                    20 hrs 52 mins      █████████████████████████   100.00 % 
+Linux                    16 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 47 mins (46.94%)
+⏱ AI Coding Time: 7 hrs 56 mins (47.48%)
 
-✍️ 1,727 lines written by AI, 10,303 lines written by hand (14.36% AI-written)
+✍️ 1,214 lines written by AI, 9,710 lines written by hand (11.11% AI-written)
 
-🔤 4,284,178 Input Tokens, 925,874 Output Tokens
+🔤 4,046,541 Input Tokens, 857,573 Output Tokens
 
-💵 $55.19 Estimated AI Cost This Week
+💵 $46.93 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 125 AI Prompts
+🧠 8 AI Sessions, 96 AI Prompts
 
-Sonnet                   1,075 lines         █████████████░░░░░░░░░░░░   53.51 % 
-Opus                     934 lines           ████████████░░░░░░░░░░░░░   46.49 % 
+Opus                     1,011 lines         █████████████████░░░░░░░░   67.94 % 
+Sonnet                   477 lines           ████████░░░░░░░░░░░░░░░░░   32.06 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 14.36% of written lines came from AI
-📚 Verbose Prompter — average 1,987 characters per prompt
-🔁 Iterative Prompter — average 21 prompts per session
-🔍 Hands-On Reviewer — 99.66% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 11.11% of written lines came from AI
+📚 Verbose Prompter — average 2,563 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🔍 Hands-On Reviewer — 99.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -225,7 +225,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 03:18:01 UTC
+ Last Updated on 04/12/2026 04:54:19 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
