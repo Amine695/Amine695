@@ -131,7 +131,7 @@
 
 ### 📊 WakaTime stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C104%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C105%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-89%20hrs%2029%20mins-blue?style=flat)
 
@@ -178,37 +178,37 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-TypeScript               1 hr 51 mins        ███████░░░░░░░░░░░░░░░░░░   28.28 % 
-Markdown                 1 hr 9 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-Python                   1 hr 2 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-JavaScript               42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-Other                    36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.13 % 
+TypeScript               1 hr 59 mins        ████████░░░░░░░░░░░░░░░░░   32.99 % 
+Markdown                 1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
+JavaScript               42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Other                    39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
+Bash                     36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
 
 💻 Operating System: 
-Linux                    6 hrs 34 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 40 mins (55.87%)
+⏱ AI Coding Time: 2 hrs 55 mins (48.42%)
 
-✍️ 2,454 lines written by AI, 474 lines written by hand (83.81% AI-written)
+✍️ 2,266 lines written by AI, 474 lines written by hand (82.7% AI-written)
 
-🔤 1,979,651 Input Tokens, 303,860 Output Tokens
+🔤 1,829,473 Input Tokens, 277,089 Output Tokens
 
-💵 $24.92 Estimated AI Cost This Week
+💵 $22.37 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 48 AI Prompts
+🧠 5 AI Sessions, 33 AI Prompts
 
-Opus                     3,185 lines         █████████████████████████   100.00 % 
+Opus                     2,997 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 83.81% of written lines came from AI
-📄 Detailed Prompter — average 1,416 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 99.35% of changed lines were hand-edited
+🤖 AI-Driven — 82.7% of written lines came from AI
+📚 Verbose Prompter — average 1,999 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 99.39% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -224,7 +224,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 17:30:30 UTC
+ Last Updated on 10/12/2026 19:03:25 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
