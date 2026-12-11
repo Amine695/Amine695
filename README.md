@@ -178,37 +178,36 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-TypeScript               1 hr 59 mins        ████████░░░░░░░░░░░░░░░░░   32.99 % 
-Markdown                 1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
-JavaScript               42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Other                    39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
-Bash                     36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
+TypeScript               1 hr 59 mins        ██████████░░░░░░░░░░░░░░░   39.57 % 
+Markdown                 59 mins             █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
+Other                    38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+Bash                     36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+Python                   18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 
 💻 Operating System: 
-Linux                    6 hrs 2 mins        █████████████████████████   100.00 % 
+Linux                    5 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 55 mins (48.42%)
+⏱ AI Coding Time: 2 hrs 11 mins (43.61%)
 
-✍️ 2,266 lines written by AI, 474 lines written by hand (82.7% AI-written)
+✍️ 2,174 lines written by AI, 469 lines written by hand (82.26% AI-written)
 
-🔤 1,829,473 Input Tokens, 277,089 Output Tokens
+🔤 1,484,554 Input Tokens, 258,584 Output Tokens
 
-💵 $22.37 Estimated AI Cost This Week
+💵 $20.29 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 33 AI Prompts
+🧠 2 AI Sessions, 22 AI Prompts
 
-Opus                     2,997 lines         █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     2,905 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 82.7% of written lines came from AI
-📚 Verbose Prompter — average 1,999 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 99.39% of changed lines were hand-edited
+🤖 AI-Driven — 82.26% of written lines came from AI
+📚 Verbose Prompter — average 2,657 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🔍 Hands-On Reviewer — 99.41% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -224,7 +223,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 19:03:25 UTC
+ Last Updated on 11/12/2026 20:18:44 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
