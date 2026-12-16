@@ -131,9 +131,9 @@
 
 ### 📊 WakaTime stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C107%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C108%20hrs%2028%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%2036%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
@@ -178,37 +178,37 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-TypeScript               1 hr 50 mins        ████████░░░░░░░░░░░░░░░░░   32.38 % 
-Other                    1 hr 17 mins        ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
-Python                   1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
-Markdown                 54 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-Bash                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+Python                   1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   31.35 % 
+Other                    1 hr 6 mins         ██████░░░░░░░░░░░░░░░░░░░   23.14 % 
+TypeScript               1 hr 5 mins         ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
+Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Bash                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
 
 💻 Operating System: 
-Linux                    5 hrs 42 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 37 mins (28.61%)
+⏱ AI Coding Time: 1 hr 6 mins (23.29%)
 
-✍️ 1,062 lines written by AI, 557 lines written by hand (65.6% AI-written)
+✍️ 564 lines written by AI, 132 lines written by hand (81.03% AI-written)
 
-🔤 898,524 Input Tokens, 144,383 Output Tokens
+🔤 532,335 Input Tokens, 62,287 Output Tokens
 
-💵 $11.60 Estimated AI Cost This Week
+💵 $5.81 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 16 AI Prompts
+🧠 2 AI Sessions, 14 AI Prompts
 
-Opus                     1,592 lines         █████████████████████████   100.00 % 
+Opus                     788 lines           █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 65.6% of written lines came from AI
-📚 Verbose Prompter — average 2,231 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 99.68% of changed lines were hand-edited
+🤖 AI-Driven — 81.03% of written lines came from AI
+📝 Concise Prompter — average 232 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 99.84% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -224,7 +224,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 23:56:48 UTC
+ Last Updated on 16/12/2026 14:58:56 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
