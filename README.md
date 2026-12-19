@@ -131,7 +131,7 @@
 
 ### 📊 WakaTime stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C113%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C114%20hrs%207%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2018%20mins-blue?style=flat)
 
@@ -178,20 +178,20 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   4 hrs 32 mins       ████████████░░░░░░░░░░░░░   47.05 % 
-TypeScript               2 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   25.11 % 
-Other                    1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-Markdown                 47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
-JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
+Python                   4 hrs 32 mins       ████████████░░░░░░░░░░░░░   46.06 % 
+TypeScript               2 hrs 37 mins       ███████░░░░░░░░░░░░░░░░░░   26.69 % 
+Other                    1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
+Markdown                 47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 💻 Operating System: 
-Linux                    9 hrs 39 mins       █████████████████████████   100.00 % 
+Linux                    9 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 49 mins (39.6%)
+⏱ AI Coding Time: 3 hrs 49 mins (38.76%)
 
 ✍️ 2,403 lines written by AI, 402 lines written by hand (85.67% AI-written)
 
@@ -224,7 +224,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 10:11:51 UTC
+ Last Updated on 19/12/2026 09:45:17 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
