@@ -135,7 +135,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2018%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.01%20million%20lines%20of%20code-blue?style=flat)
 
@@ -178,37 +178,37 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   3 hrs 33 mins       █████████████░░░░░░░░░░░░   53.85 % 
-TypeScript               1 hr 45 mins        ███████░░░░░░░░░░░░░░░░░░   26.51 % 
-Markdown                 34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
-Other                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
-JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Python                   3 hrs 3 mins        █████████████░░░░░░░░░░░░   50.22 % 
+TypeScript               1 hr 45 mins        ███████░░░░░░░░░░░░░░░░░░   28.73 % 
+Markdown                 33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
+Other                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 
 💻 Operating System: 
-Linux                    6 hrs 36 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 55 mins (44.4%)
+⏱ AI Coding Time: 2 hrs 42 mins (44.42%)
 
-✍️ 1,844 lines written by AI, 271 lines written by hand (87.19% AI-written)
+✍️ 1,839 lines written by AI, 271 lines written by hand (87.16% AI-written)
 
-🔤 1,948,542 Input Tokens, 267,986 Output Tokens
+🔤 1,645,425 Input Tokens, 256,766 Output Tokens
 
-💵 $29.89 Estimated AI Cost This Week
+💵 $28.03 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 47 AI Prompts
+🧠 2 AI Sessions, 42 AI Prompts
 
-Opus                     2,336 lines         █████████████████████████   100.00 % 
+Opus                     2,331 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.19% of written lines came from AI
-📄 Detailed Prompter — average 1,350 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 15.13% of changed lines were hand-edited
+🤖 AI-Driven — 87.16% of written lines came from AI
+📄 Detailed Prompter — average 1,480 characters per prompt
+🔁 Iterative Prompter — average 21 prompts per session
+🚀 High AI Trust — 15.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -224,7 +224,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 10:55:26 UTC
+ Last Updated on 23/12/2026 11:03:16 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
