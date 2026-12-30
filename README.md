@@ -135,7 +135,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2025%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-16-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.01%20million%20lines%20of%20code-blue?style=flat)
 
@@ -178,20 +178,21 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   59 mins             █████████████░░░░░░░░░░░░   50.52 % 
-Markdown                 39 mins             ████████░░░░░░░░░░░░░░░░░   33.36 % 
-TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
+Python                   59 mins             █████████████░░░░░░░░░░░░   50.39 % 
+Markdown                 39 mins             ████████░░░░░░░░░░░░░░░░░   33.54 % 
+TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
 Docker                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
 
 💻 Operating System: 
-Linux                    1 hr 58 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 58 mins        █████████████████████████   99.74 % 
+Mac                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 mins (5.7%)
+⏱ AI Coding Time: 6 mins (5.68%)
 
 ✍️ 0 lines written by AI, 126 lines written by hand (0.0% AI-written)
 
@@ -223,7 +224,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 11:50:58 UTC
+ Last Updated on 30/12/2026 11:26:48 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
