@@ -135,7 +135,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2025%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-16-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-20-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.01%20million%20lines%20of%20code-blue?style=flat)
 
@@ -178,37 +178,16 @@ Sunday                   38 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   59 mins             █████████████░░░░░░░░░░░░   50.39 % 
-Markdown                 39 mins             ████████░░░░░░░░░░░░░░░░░   33.54 % 
-TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Docker                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+Markdown                 0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 58 mins        █████████████████████████   99.74 % 
-Mac                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Mac                      0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 mins (5.68%)
-
-✍️ 0 lines written by AI, 126 lines written by hand (0.0% AI-written)
-
-🔤 676,817 Input Tokens, 12,484 Output Tokens
-
-💵 $3.38 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 3 AI Prompts
-
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 276 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in C** 
@@ -224,7 +203,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 11:26:48 UTC
+ Last Updated on 31/12/2026 11:45:26 UTC
 <!--END_SECTION:waka-->
 
 <p align = "center">
